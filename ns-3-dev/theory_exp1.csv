@@ -1,0 +1,9 @@
+Distance_m,Friis_SNR_dB,Friis_Throughput_Mbps,LogDistance_SNR_dB,LogDistance_Throughput_Mbps,ThreeGppUmi_SNR_dB,ThreeGppUmi_Throughput_Mbps
+2,51.5,286,45.4,286,68.6,286
+10,37.5,286,24.4,230,53.9,286
+20,31.5,286,15.4,140,47.5,286
+30,28.0,250,10.1,80,43.8,286
+40,25.5,230,6.4,20,41.3,250
+50,23.5,200,3.4,0,39.2,250
+60,21.9,180,1.0,0,37.6,230
+68,20.8,180,-0.6,0,36.5,230
